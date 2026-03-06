@@ -1,0 +1,144 @@
+ body {
+  font-family: "Arial", sans-serif;
+  background: rgb(203, 202, 202);
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  min-width: 320px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.inputBox {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.addBtn {
+  background-color: #4CAF50; 
+  color: white;
+}
+
+.editMainBtn {
+  background-color: #2196F3; 
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #333;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+  cursor: pointer;
+
+}
+
+.btnBox {
+  display: flex;
+  gap: 15px;
+}
+
+.editBtn {
+  background-color: #4CAF50; 
+  color: white;
+  margin-right: 12px;
+}
+
+.deleteBtn {
+  background-color: #ff4d4d; 
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+.complete {
+  text-decoration: line-through;
+  color: #999;
+  cursor: pointer;
+}
+.filters{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:15px;
+}
+
+.filters button{
+  flex:1;
+  margin:3px;
+  background:#555;
+  color:white;
+}
+
+.counter{
+  text-align:center;
+  margin-bottom:10px;
+  color:#555;
+  font-weight:bold;
+}
+
+.completed{
+  text-decoration: line-through;
+  color:#bbb;
+} 
+
+.clearBtn{
+  margin-top: 20px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff4d4f;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.clearBtn:hover{
+  background-color: #d9363e;
+  transform: scale(1.05);
+}
+  
